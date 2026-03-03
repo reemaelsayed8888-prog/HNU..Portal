@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HNU Portal - Transcript</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+        body { display: flex; background: #f4f6fa; min-height: 100vh; direction: ltr; }
+        
+        /* القائمة الجانبية */
+        .sidebar { width: 240px; background: #1e3a5f; color: white; position: fixed; height: 100vh; right: 0; padding-top: 20px; }
+        .logo { text-align: center; font-weight: 600; font-size: 18px; margin-bottom: 30px; border-bottom: 1px solid #2c4a75; padding-bottom: 15px; }
+        .menu { list-style: none; }
+        .menu li { padding: 15px 20px; cursor: pointer; text-align: right; display: flex; justify-content: flex-end; align-items: center; gap: 10px; }
+        .menu li.active { background: #2c5a8c; border-right: 4px solid #ffd54f; }
+        
+        /* المحتوى الرئيسي */
+        .main { flex: 1; margin-right: 240px; width: calc(100% - 240px); }
+        
+        /* الشريط العلوي */
+        .top-bar { 
+            background: white; 
+            padding: 10px 25px; 
+            display: flex; 
+            justify-content: space-between; 
+            align-items: center; 
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            position: sticky; top: 0; z-index: 100;
+        }
+        .user-info { display: flex; align-items: center; gap: 12px; direction: rtl; }
+        .user-avatar { width: 38px; height: 38px; background: #2c5a8c; color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; }
+        .user-name { font-size: 13px; color: #333; font-weight: 600; }
+        .id-badge { background: #f0f4f8; padding: 3px 10px; border-radius: 15px; font-size: 11px; color: #555; }
+
+        /* منطقة الصور */
+        .content-area { padding: 25px; text-align: center; }
+        .transcript-img { 
+            width: 100%; 
+            max-width: 750px; 
+            border-radius: 12px; 
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1); 
+            margin-bottom: 30px; 
+            border: 1px solid #eee;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="sidebar">
+        <div class="logo">HNU Portal</div>
+        <ul class="menu">
+            <li onclick="location.href='profile.html'">Student Info</li>
+            <li class="active">Transcript</li>
+            <li>Payments</li>
+            <li onclick="location.href='index.html'" style="color: #ff7675; margin-top: 20px;">Logout</li>
+        </ul>
+    </div>
+
+    <div class="main">
+        <div class="top-bar">
+            <div style="color: #ccc; font-size: 18px;">🔔</div>
+            <div class="user-info">
+                <div class="user-avatar">را</div>
+                <div>
+                    <div class="user-name">ريم عادل السيد احمد</div>
+                    <div class="id-badge">ID: 913240190</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="content-area">
+            <h3 style="margin-bottom: 25px; color: #1e3a5f; text-align: left; padding-left: 10px;">Academic Transcript (3 Pages)</h3>
+            
+            <img class="transcript-img" src="result1.jpg" alt="Transcript Page 1">
+            <img class="transcript-img" src="result2.jpg" alt="Transcript Page 2">
+            <img class="transcript-img" src="result3.jpg" alt="Transcript Page 3">
+            
+        </div>
+    </div>
+
+</body>
+</html>
